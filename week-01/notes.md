@@ -1,33 +1,27 @@
-# Day 1 — Math and Python checks
+# Day 1
 
-- Scalars are single numerical values. Python distinguishes integers and floats.
-- Parentheses change evaluation order; division precedes subtraction.
-- True division returns a float for these operands. Floor division rounds toward negative infinity and returns an int for integer operands.
-- Catching ZeroDivisionError lets the script continue rather than crash.
+## What I learned
 
-## Actual output
+- A scalar is a single number.
+- Integers are whole numbers and floats can have decimal values.
+- Python calculates what is inside parentheses first in these examples.
+- Division comes before subtraction.
+- / gives true division while // rounds down.
+- try and except help handle errors without crashing the program.
 
-Executed with Python in a local test environment (not GitHub Actions).
+## Expected output
 
 ```text
-Scalars & variables
-learning_rate 0.01 <class 'float'>
-count 10 <class 'int'>
-weight 0.75 <class 'float'>
-
-Algebra & precedence
-(10 - 4) / 2 = 3.0
-10 - 4 / 2 = 8.0
-
-Division comparison
-4 / 2 = 2.0 <class 'float'>
-4 // 2 = 2 <class 'int'>
-5 / 2 = 2.5 <class 'float'>
-5 // 2 = 2 <class 'int'>
-
-Edge-case guard
-Caught ZeroDivisionError: division by zero
-Script completed.
+0.01 <class 'float'>
+10 <class 'int'>
+0.75 <class 'float'>
+3.0
+8.0
+2.0
+2
+2.5
+2
+Cannot divide by zero
 ```
 
-All predictions matched the observed output. The script exited successfully.
+Run day1_check.py to confirm these results.
